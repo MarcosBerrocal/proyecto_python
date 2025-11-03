@@ -1,0 +1,10 @@
+[
+    {
+        "nombre": "paco",
+        "dinero": 20
+    },
+    {
+        "nombre": "ana",
+        "dinero": 30
+    }
+]
